@@ -51,8 +51,6 @@ Le projet suit l'approche **Atomic Design** :
 
 ## Charte Graphique
 
-Tous les éléments visuels respectent la charte graphique définie dans `/charte-graphique.html` et `/charte-graphique.md` à la racine du projet.
-
 ### Palette de Couleurs
 
 - **Charbon Profond** : `#1A1614` (fond principal)
@@ -120,7 +118,7 @@ Le site est optimisé pour le référencement :
 
 - restaurant gastronomique Paris
 - cuisine feu de bois
-- Adrien Sauvage
+- Adrienne Sauvage
 - L'Obsidienne
 - restaurant Paris 1er
 - cuisine tellurique
