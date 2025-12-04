@@ -1,0 +1,15 @@
+---
+interface Props {
+  level: 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'hero';
+  class?: string;
+}
+
+const { level, class: className = '' } = Astro.props;
+
+const Tag = level === 'hero' ? 'h1' : level;
+const heroClasses = level === 'hero' ? 'text-hero font-black uppercase tracking-tight' : '';
+---
+
+<Tag class={`${heroClasses} ${className}`}>
+  <slot />
+</Tag>

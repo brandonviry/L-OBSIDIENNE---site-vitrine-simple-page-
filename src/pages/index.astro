@@ -1,0 +1,20 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import Hero from '../components/Hero.astro';
+import Menu from '../components/Menu.astro';
+import Chef from '../components/Chef.astro';
+import InfosPratiques from '../components/InfosPratiques.astro';
+
+const seoData = {
+  title: "L'Obsidienne - Restaurant Gastronomique au Feu de Bois à Paris 1er",
+  description: "Découvrez L'Obsidienne, restaurant gastronomique de la cheffe Adrienne. Cuisine tellurique au feu de bois et pierre chaude. Réservation au 01 23 45 67 89. Paris 1er.",
+  keywords: "restaurant gastronomique Paris, cuisine feu de bois, Adrienne, L'Obsidienne, restaurant Paris 1er, cuisine tellurique, gastronomie française, restaurant étoilé, réservation restaurant Paris",
+};
+---
+
+<MainLayout {...seoData}>
+  <Hero />
+  <Menu />
+  <Chef />
+  <InfosPratiques />
+</MainLayout>

@@ -1,0 +1,20 @@
+{
+  "name": "lobsidienne-website",
+  "version": "1.0.0",
+  "description": "Site vitrine pour le restaurant L'Obsidienne",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "keywords": ["astro", "restaurant", "gastronomie"],
+  "author": "L'Obsidienne",
+  "license": "ISC",
+  "dependencies": {
+    "@astrojs/tailwind": "^6.0.2",
+    "astro": "^5.16.4",
+    "tailwindcss": "^3.4.18"
+  }
+}

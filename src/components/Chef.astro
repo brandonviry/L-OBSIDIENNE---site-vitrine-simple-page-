@@ -1,0 +1,47 @@
+---
+import Heading from './ui/Heading.astro';
+import Text from './ui/Text.astro';
+import Image from './ui/Image.astro';
+---
+
+<section id="chef" class="py-24 px-6 bg-charbon-profond">
+  <div class="max-w-6xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <!-- Image du chef -->
+      <div class="order-2 lg:order-1">
+        <div class="relative aspect-[4/5] overflow-hidden rounded-sm border border-laiton-dore/30">
+          <Image
+            src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=1977"
+            alt="Cheffe Adrienne"
+            loading="lazy"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-charbon-profond/60 to-transparent"></div>
+        </div>
+      </div>
+
+      <!-- Contenu -->
+      <div class="order-1 lg:order-2">
+        <p class="text-xs uppercase tracking-widest text-laiton-dore mb-4 font-semibold">
+          La Cheffe
+        </p>
+        <Heading level="h2" class="mb-6 text-blanc-casse">
+          Adrienne Sauvage
+        </Heading>
+        <Text variant="large" class="text-or-vieilli mb-6 font-accent italic text-xl">
+          "Une obsession : le produit brut, sans artifice."
+        </Text>
+        <Text class="text-blanc-casse/90 mb-4">
+          Passée par les cuisines de Tokyo et Copenhague, Adrienne a forgé sa vision de la gastronomie
+          au contact des plus grands chefs.
+        </Text>
+        <Text class="text-blanc-casse/90 mb-4">
+          De retour à Paris, elle crée L'Obsidienne pour y exprimer sa cuisine tellurique :
+          une approche où le feu de bois et la pierre chaude révèlent l'essence des produits.
+        </Text>
+        <Text class="text-blanc-casse/90">
+          Chaque assiette est un voyage sensoriel, un dialogue entre force primitive et finesse contemporaine.
+        </Text>
+      </div>
+    </div>
+  </div>
+</section>

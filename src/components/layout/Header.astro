@@ -1,0 +1,89 @@
+---
+// Header avec Navbar
+---
+
+<header class="fixed top-0 left-0 right-0 z-50 bg-charbon-profond/95 backdrop-blur-sm border-b border-gris-pierre/30">
+  <nav class="max-w-7xl mx-auto px-6 py-4">
+    <div class="flex items-center justify-between">
+      <!-- Logo -->
+      <a href="/" class="font-heading text-2xl font-bold text-laiton-dore tracking-tight hover:text-or-vieilli transition-colors">
+        L'OBSIDIENNE
+      </a>
+
+      <!-- Navigation Desktop -->
+      <ul class="hidden md:flex items-center space-x-8">
+        <li>
+          <a href="#menu" class="text-blanc-casse hover:text-laiton-dore transition-colors text-sm uppercase tracking-wider font-semibold">
+            La Carte
+          </a>
+        </li>
+        <li>
+          <a href="#chef" class="text-blanc-casse hover:text-laiton-dore transition-colors text-sm uppercase tracking-wider font-semibold">
+            La Cheffe
+          </a>
+        </li>
+        <li>
+          <a href="#infos" class="text-blanc-casse hover:text-laiton-dore transition-colors text-sm uppercase tracking-wider font-semibold">
+            Infos
+          </a>
+        </li>
+        <li>
+          <a href="#reservation" class="bg-laiton-dore text-charbon-profond px-6 py-2 text-sm uppercase tracking-wider font-semibold hover:bg-or-vieilli transition-all">
+            Réserver
+          </a>
+        </li>
+      </ul>
+
+      <!-- Menu Mobile (Hamburger) -->
+      <button id="mobile-menu-button" class="md:hidden text-blanc-casse hover:text-laiton-dore transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Navigation Mobile -->
+    <div id="mobile-menu" class="hidden md:hidden pt-4 pb-2">
+      <ul class="flex flex-col space-y-4">
+        <li>
+          <a href="#menu" class="block text-blanc-casse hover:text-laiton-dore transition-colors text-sm uppercase tracking-wider font-semibold">
+            La Carte
+          </a>
+        </li>
+        <li>
+          <a href="#chef" class="block text-blanc-casse hover:text-laiton-dore transition-colors text-sm uppercase tracking-wider font-semibold">
+            La Cheffe
+          </a>
+        </li>
+        <li>
+          <a href="#infos" class="block text-blanc-casse hover:text-laiton-dore transition-colors text-sm uppercase tracking-wider font-semibold">
+            Infos
+          </a>
+        </li>
+        <li>
+          <a href="#reservation" class="block bg-laiton-dore text-charbon-profond px-6 py-2 text-sm uppercase tracking-wider font-semibold hover:bg-or-vieilli transition-all text-center">
+            Réserver
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<script>
+  // Toggle mobile menu
+  const mobileMenuButton = document.getElementById('mobile-menu-button');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  mobileMenuButton?.addEventListener('click', () => {
+    mobileMenu?.classList.toggle('hidden');
+  });
+
+  // Close mobile menu when clicking on a link
+  const mobileLinks = mobileMenu?.querySelectorAll('a');
+  mobileLinks?.forEach(link => {
+    link.addEventListener('click', () => {
+      mobileMenu?.classList.add('hidden');
+    });
+  });
+</script>

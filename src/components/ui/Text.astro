@@ -1,0 +1,19 @@
+---
+interface Props {
+  variant?: 'body' | 'large' | 'small' | 'accent';
+  class?: string;
+}
+
+const { variant = 'body', class: className = '' } = Astro.props;
+
+const variantClasses = {
+  body: 'text-base',
+  large: 'text-lg',
+  small: 'text-sm',
+  accent: 'font-accent italic',
+};
+---
+
+<p class={`${variantClasses[variant]} ${className}`}>
+  <slot />
+</p>

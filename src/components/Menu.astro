@@ -1,0 +1,58 @@
+---
+import Heading from './ui/Heading.astro';
+import Text from './ui/Text.astro';
+import Card from './ui/Card.astro';
+
+const dishes = [
+  {
+    category: 'Entrée',
+    name: 'Raviole de tourteau',
+    description: 'Bouillon fumé à la citronnelle',
+    price: '24€',
+  },
+  {
+    category: 'Plat Signature',
+    name: 'Pigeon de Racan cuit sur coffre',
+    description: 'Betterave en croûte de sel, jus au poivre de Sichuan',
+    price: '42€',
+  },
+  {
+    category: 'Dessert',
+    name: 'Ganache chocolat noir 70%',
+    description: 'Tuile au sarrasin et glace foin',
+    price: '18€',
+  },
+];
+---
+
+<section id="menu" class="py-24 px-6 bg-pierre-mouillee">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-16">
+      <Heading level="h2" class="mb-4 text-blanc-casse">
+        La Carte
+      </Heading>
+      <Text class="text-or-vieilli max-w-2xl mx-auto">
+        Un extrait de notre carte, qui évolue au rythme des saisons et des trouvailles du marché.
+      </Text>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      {dishes.map((dish) => (
+        <Card>
+          <p class="text-xs uppercase tracking-widest text-laiton-dore mb-3 font-semibold">
+            {dish.category}
+          </p>
+          <h3 class="font-accent text-2xl text-or-vieilli mb-3 font-semibold">
+            {dish.name}
+          </h3>
+          <Text variant="small" class="text-blanc-casse/80 mb-4">
+            {dish.description}
+          </Text>
+          <p class="font-accent text-3xl text-laiton-dore font-semibold">
+            {dish.price}
+          </p>
+        </Card>
+      ))}
+    </div>
+  </div>
+</section>

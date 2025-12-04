@@ -1,0 +1,69 @@
+---
+import Heading from './ui/Heading.astro';
+import Text from './ui/Text.astro';
+import Button from './ui/Button.astro';
+import Card from './ui/Card.astro';
+---
+
+<section id="infos" class="py-24 px-6 bg-pierre-mouillee">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-16">
+      <Heading level="h2" class="mb-4 text-blanc-casse">
+        Informations Pratiques
+      </Heading>
+      <Text class="text-or-vieilli max-w-2xl mx-auto">
+        Nous vous accueillons du mardi au samedi pour une expérience gastronomique inoubliable.
+      </Text>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+      <!-- Adresse -->
+      <Card class="text-center">
+        <div class="text-4xl mb-4">📍</div>
+        <h3 class="font-accent text-2xl text-or-vieilli mb-3 font-semibold">
+          Adresse
+        </h3>
+        <Text class="text-blanc-casse/90">
+          4 rue de la Cendre<br />
+          75001 Paris<br />
+          France
+        </Text>
+      </Card>
+
+      <!-- Horaires -->
+      <Card class="text-center">
+        <div class="text-4xl mb-4">⏰</div>
+        <h3 class="font-accent text-2xl text-or-vieilli mb-3 font-semibold">
+          Horaires
+        </h3>
+        <Text class="text-blanc-casse/90">
+          Du mardi au samedi<br />
+          19h30 - 22h00<br />
+          Fermé dimanche et lundi
+        </Text>
+      </Card>
+    </div>
+
+    <!-- Réservation -->
+    <div id="reservation" class="text-center">
+      <Card class="max-w-2xl mx-auto">
+        <div class="text-5xl mb-6">🍽️</div>
+        <Heading level="h3" class="mb-4 text-blanc-casse">
+          Réservation
+        </Heading>
+        <Text class="text-blanc-casse/90 mb-6">
+          Pour réserver une table, nous vous invitons à nous contacter par téléphone ou par email.
+          Nos tables sont précieuses et nous recommandons de réserver à l'avance.
+        </Text>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button variant="primary" href="tel:+33123456789">
+            01 23 45 67 89
+          </Button>
+          <Button variant="secondary" href="mailto:contact@lobsidienne.fr">
+            contact@lobsidienne.fr
+          </Button>
+        </div>
+      </Card>
+    </div>
+  </div>
+</section>
