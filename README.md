@@ -2,6 +2,9 @@
 
 Site web du restaurant gastronomique L'Obsidienne, réalisé avec **Astro** et **Tailwind CSS**.
 
+
+Ce site web est réalisé pour une démonstration pour une candidature.
+
 ## Structure du Projet
 
 ```
@@ -154,9 +157,8 @@ npm run build
    - Adresse email
    - Horaires d'ouverture
 
-3. **Logo** : Générer le logo avec le prompt disponible dans `/logo-prompt.md`
 
-4. **Favicon** : Créer et ajouter les favicons dans `/public`
+3. **Favicon** : Créer et ajouter les favicons dans `/public`
 
 ## Licence
 
