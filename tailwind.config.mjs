@@ -25,7 +25,7 @@ export default {
         'accent': ['"Cormorant Garamond"', 'Georgia', 'serif'],
       },
       fontSize: {
-        'hero': '4.5rem',
+        'hero': '4rem',
       },
       letterSpacing: {
         'tight': '-0.02em',
